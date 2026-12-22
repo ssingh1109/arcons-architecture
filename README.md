@@ -157,9 +157,3 @@ npm run start
 
 ---
 
-## Office Information
-
-- **Firm**: ARCONS — Architects, Engineers, Interior Designers & Valuers (Est. 1997)
-- **Address**: 49/G-7, Lotus Apartment, Taskent Marg, Prayagraj, UP, India
-- **Phone**: +91 94152 14329
-- **Email**: writetoarcons@gmail.com | arconsteam@gmail.com
